@@ -1,5 +1,5 @@
 {
-  "latest_period": "2026-9",
+  "latest_period": "2026-10",
   "periods": {
     "2026-8": {
       "url": "https://raw.githubusercontent.com/dorony77/helpexpert-updates/main/fedstat_periods/2026_08.json",
@@ -9,6 +9,11 @@
     "2026-9": {
       "url": "https://raw.githubusercontent.com/dorony77/helpexpert-updates/main/fedstat_periods/2026_09.json",
       "sha256": "48d3a57820709135b695b44cc4b337cb3a3304be48d91fe05731219120635ad6",
+      "regions_count": 85
+    },
+    "2026-10": {
+      "url": "https://raw.githubusercontent.com/dorony77/helpexpert-updates/main/fedstat_periods/2026_10.json",
+      "sha256": "50e388a53473cce8488654e9b911d473881aff69735d8fc4995e0a526fc2b18a",
       "regions_count": 85
     }
   }
