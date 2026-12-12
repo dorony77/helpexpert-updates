@@ -1,13 +1,13 @@
 {
-  "version": "2.0.20",
+  "version": "2.0.21",
   "url": "https://raw.githubusercontent.com/dorony77/helpexpert-updates/main/Helpexpert.exe",
-  "sha256": "862e5b8280c2b1aef5642f80af35562e4872351fa5f483951903ed2bee4d4ee7",
-  "signature": "6d48ce206884109afaa0d95f8286ae8a096f11d803c45052b099e186ab30d6233d830bf429023dbfb557049d3f29d5c36261a27d8a38a96158ee397e89ea9101",
-  "notes": "## 2.0.20 (2026-12-11)\n\n- «Вектор»: исправлено распознавание оригинальных запчастей KIA и Hyundai, которые площадка показывает под общей маркой Hyundai-KIA.\n- Для Hyundai-KIA используется правильный адрес поиска, даже если в деле записан другой вид дефиса.",
+  "sha256": "711ac63a035cb14b41d399f72cb67057e308432885ba8b6bb6792981c5c29b67",
+  "signature": "f92b92545b1ab49ce12e8b332ae951cc43d25e844d662a15e1389a02350822d0073008c4deeabdc8f9db90f7ee996f35badde150e83ffa0e1e19d4b10ceb5d0b",
+  "notes": "## 2.0.21 (2026-12-12)\n\n- «Вектор»: исправлено распознавание страницы с сообщением «Товар не найден». Программа сверяет артикул, указывает 0* и продолжает сбор.",
   "mirrors": [
     {
       "type": "mailru_public",
-      "url": "https://cloud.mail.ru/public/9333/SCfCF5vPj/Helpexpert_2.0.20.exe"
+      "url": "https://cloud.mail.ru/public/9333/SCfCF5vPj/Helpexpert_2.0.21.exe"
     }
   ]
 }
