@@ -1,13 +1,13 @@
 {
-  "version": "2.0.21",
+  "version": "2.0.22",
   "url": "https://raw.githubusercontent.com/dorony77/helpexpert-updates/main/Helpexpert.exe",
-  "sha256": "711ac63a035cb14b41d399f72cb67057e308432885ba8b6bb6792981c5c29b67",
-  "signature": "f92b92545b1ab49ce12e8b332ae951cc43d25e844d662a15e1389a02350822d0073008c4deeabdc8f9db90f7ee996f35badde150e83ffa0e1e19d4b10ceb5d0b",
-  "notes": "## 2.0.21 (2026-12-12)\n\n- «Вектор»: исправлено распознавание страницы с сообщением «Товар не найден». Программа сверяет артикул, указывает 0* и продолжает сбор.",
+  "sha256": "f3b2bd77f6ce951cbd0295f16c0359e040c0345738e64a7d489560f016543342",
+  "signature": "1bf7cbe3050a4615d194bc8d7c417cfc378ae8fbdaa96291ca4ab7632be7ead63cc80edced733bf6a77b4eb3591a19bb4b6c565d70aa0a0d834870f9527c6309",
+  "notes": "## 2.0.22 (2026-12-13)\n\n- «Вектор»: статус «Нет в продаже» для точного артикула отмечается как 0*, и сбор продолжается.\n- При коэффициенте инфляции 1,0000 в программе и отчёте остаётся одна итоговая колонка «Расчётная цена».\n- В отчёте Excel у отметок 0* убрана тёмная заливка. Площадка в таблице подписана «Вектор».",
   "mirrors": [
     {
       "type": "mailru_public",
-      "url": "https://cloud.mail.ru/public/9333/SCfCF5vPj/Helpexpert_2.0.21.exe"
+      "url": "https://cloud.mail.ru/public/9333/SCfCF5vPj/Helpexpert_2.0.22.exe"
     }
   ]
 }
