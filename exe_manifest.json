@@ -1,13 +1,13 @@
 {
-  "version": "2.0.22",
+  "version": "2.0.23",
   "url": "https://raw.githubusercontent.com/dorony77/helpexpert-updates/main/Helpexpert.exe",
-  "sha256": "f3b2bd77f6ce951cbd0295f16c0359e040c0345738e64a7d489560f016543342",
-  "signature": "1bf7cbe3050a4615d194bc8d7c417cfc378ae8fbdaa96291ca4ab7632be7ead63cc80edced733bf6a77b4eb3591a19bb4b6c565d70aa0a0d834870f9527c6309",
-  "notes": "## 2.0.22 (2026-12-13)\n\n- «Вектор»: статус «Нет в продаже» для точного артикула отмечается как 0*, и сбор продолжается.\n- При коэффициенте инфляции 1,0000 в программе и отчёте остаётся одна итоговая колонка «Расчётная цена».\n- В отчёте Excel у отметок 0* убрана тёмная заливка. Площадка в таблице подписана «Вектор».",
+  "sha256": "8588b382b4218f218f6095057fab7a5be978f8ada948d0ab2d64052f678530bb",
+  "signature": "8f97221241d116aa090856d56f1e78583a1aa25999f537f056d560db1ddad748902a9a0c630372ed8687fbbd8734872fe9db4d77f94900c4e8e448346dbe9e09",
+  "notes": "## 2.0.23 (2026-12-14)\n\n- «Сбор цен»: можно загрузить несколько сохранённых корзин MHTML и восстановить пропущенные цены по артикулам.\n- Импорт сохраняет уже введённые цены и пропускает артикулы, для которых в корзинах указаны разные цены.",
   "mirrors": [
     {
       "type": "mailru_public",
-      "url": "https://cloud.mail.ru/public/9333/SCfCF5vPj/Helpexpert_2.0.22.exe"
+      "url": "https://cloud.mail.ru/public/9333/SCfCF5vPj/Helpexpert_2.0.23.exe"
     }
   ]
 }
